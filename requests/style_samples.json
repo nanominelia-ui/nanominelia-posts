@@ -6,11 +6,11 @@
   ],
   "em": "骨と歯",
   "queries": [
-   "milk",
-   "small fish dried",
+   "milk bottle",
    "tofu",
-   "broccoli",
-   "sesame seeds"
+   "cheese",
+   "sardines",
+   "almonds"
   ],
   "hook": "カルシウムは、\\n体のどこにある?",
   "ans": "体内のカルシウムの大部分は、骨と歯にあります。",
@@ -26,11 +26,11 @@
   ],
   "em": "5つ",
   "queries": [
-   "nutrition label",
-   "notebook",
    "vegetables market",
-   "fish",
-   "rice bowl"
+   "rice bowl food",
+   "salmon fillet",
+   "eggs",
+   "fruits"
   ],
   "hook": "食事摂取基準の\\n指標は、いくつ?",
   "ans": "推定平均必要量・推奨量・目安量・耐容上限量・目標量の5つです。",
@@ -47,11 +47,11 @@
   ],
   "em": "違い",
   "queries": [
-   "notebook pen",
-   "vegetables",
    "tofu",
-   "fish",
-   "salad bowl"
+   "pumpkin",
+   "salmon fillet",
+   "salad",
+   "eggs"
   ],
   "hook": "「推奨量」と\\n「目安量」の違い",
   "ans": "推奨量は計算で、目安量は十分な根拠が得にくいときに決められた値です。",
@@ -68,11 +68,11 @@
   ],
   "em": "上限",
   "queries": [
-   "measuring spoon",
-   "tablet",
-   "water glass",
+   "glass of water",
+   "green tea cup",
    "vegetables basket",
-   "green tea"
+   "salt spoon",
+   "apple"
   ],
   "hook": "「耐容上限量」は、\\nどんな値?",
   "ans": "習慣的に摂っても、健康障害のリスクがないとされる上限の値です。",
@@ -88,11 +88,11 @@
   ],
   "em": "マンガン",
   "queries": [
-   "tea leaves",
    "brown rice",
    "soybeans",
-   "nuts",
-   "pineapple"
+   "walnuts",
+   "pineapple",
+   "teapot"
   ],
   "hook": "マンガンにも、\\n基準がある?",
   "ans": "目安量と耐容上限量が設定されています。",
@@ -108,11 +108,11 @@
   ],
   "em": "モリブデン",
   "queries": [
-   "beans",
    "lentils",
    "peas",
-   "grain",
-   "bread"
+   "bread loaf",
+   "wheat field",
+   "soybeans"
   ],
   "hook": "モリブデンにも、\\n基準がある?",
   "ans": "推奨量などが設定されています。",
@@ -130,10 +130,10 @@
   "em": "食塩相当量",
   "queries": [
    "salt shaker",
-   "miso soup",
-   "soy sauce",
-   "pickles",
-   "salt crystals"
+   "miso soup bowl",
+   "salt crystals",
+   "ramen soup",
+   "cucumber"
   ],
   "hook": "ナトリウムは、\\n食塩相当量で見る?",
   "ans": "食事摂取基準では、食塩相当量(g)でも示されています。",
@@ -150,11 +150,11 @@
   ],
   "em": "健康な人",
   "queries": [
-   "family dinner table",
-   "breakfast",
+   "rice bowl food",
    "salad",
    "fruit bowl",
-   "rice and miso soup"
+   "grilled fish",
+   "vegetables basket"
   ],
   "hook": "食事摂取基準は、\\n誰のための基準?",
   "ans": "健康な人を対象に、栄養素の摂取量の目安を示したものです。",
@@ -170,11 +170,11 @@
   ],
   "em": "年齢",
   "queries": [
-   "children lunch",
-   "elderly dinner",
-   "family meal",
-   "school lunch",
-   "fruit"
+   "salad bowl",
+   "fruit basket",
+   "rice",
+   "vegetable soup",
+   "bread"
   ],
   "hook": "基準は、\\n年齢で変わる?",
   "ans": "性別と年齢の区分ごとに、数値が示されています。",
@@ -191,10 +191,10 @@
   ],
   "em": "付加量",
   "queries": [
-   "pregnant woman belly hands",
-   "soup",
    "spinach",
+   "vegetable soup",
    "fruit plate",
+   "salmon fillet",
    "tea cup"
   ],
   "hook": "妊娠中・授乳中の\\n基準もある?",
@@ -214,9 +214,9 @@
   "queries": [
    "calendar",
    "notebook",
-   "document stack",
-   "pen",
-   "desk plant"
+   "pen desk",
+   "coffee desk",
+   "plant desk"
   ],
   "hook": "2025年版は、\\nいつまで使う?",
   "ans": "2025年度から2029年度までの、5年間です。",
@@ -232,11 +232,11 @@
   ],
   "em": "1000分の1",
   "queries": [
-   "measuring spoon",
    "kitchen scale",
    "sea salt",
-   "spoon powder",
-   "glass jar"
+   "glass jar",
+   "salt crystals",
+   "spoon salt"
   ],
   "hook": "mgとμgは、\\nどれだけ違う?",
   "ans": "1mgは1000μg。μgは、mgの1000分の1です。",
@@ -252,11 +252,11 @@
   ],
   "em": "習慣的",
   "queries": [
-   "calendar week",
-   "meal prep",
    "lunch box",
-   "dinner table",
-   "breakfast plate"
+   "meal prep",
+   "breakfast plate",
+   "salad bowl",
+   "dinner plate"
   ],
   "hook": "1日だけで、\\n判断していい?",
   "ans": "基準は、習慣的な摂取量で考えるものです。",
