@@ -1,146 +1,269 @@
 [
  {
-  "no": 48,
+  "no": 55,
   "styles": [
    "recipe"
   ],
-  "em": "13種類",
+  "em": "骨と歯",
   "queries": [
-   "periodic table",
-   "vegetables basket",
-   "seaweed",
-   "nuts",
-   "salt crystals"
+   "milk",
+   "small fish dried",
+   "tofu",
+   "broccoli",
+   "sesame seeds"
   ],
-  "hook": "ミネラルは、\\n全部で何種類?",
-  "ans": "食事摂取基準では、13種類のミネラルが扱われています。",
-  "why": "多量ミネラル5種と、微量ミネラル8種に分けられているからです。",
-  "pt": "まずは、名前だけでも知っておく。",
+  "hook": "カルシウムは、\\n体のどこにある?",
+  "ans": "体内のカルシウムの大部分は、骨と歯にあります。",
+  "why": "食事摂取基準でも、カルシウムは骨や歯の構成成分として説明されているからです。",
+  "pt": "毎日の食事で、少しずつ。",
   "cta": "保存して、見返そう",
   "apply": true
  },
  {
-  "no": 49,
+  "no": 56,
   "styles": [
    "magazine"
   ],
-  "em": "5種類",
+  "em": "5つ",
   "queries": [
-   "salt",
-   "bananas",
-   "milk glass",
-   "almonds",
-   "cheese"
+   "nutrition label",
+   "notebook",
+   "vegetables market",
+   "fish",
+   "rice bowl"
   ],
-  "hook": "多量ミネラルは、\\nどの5種類?",
-  "ans": "ナトリウム・カリウム・カルシウム・マグネシウム・リンです。",
-  "why": "食事摂取基準で、必要量の多いグループとして扱われているからです。",
-  "pt": "名前は、5つまとめて覚える。",
+  "hook": "食事摂取基準の\\n指標は、いくつ?",
+  "ans": "推定平均必要量・推奨量・目安量・耐容上限量・目標量の5つです。",
+  "why": "栄養素ごとに、基準の決め方が異なるからです。",
+  "pt": "まずは、名前だけ覚える。",
   "cta": "あとで見返せるように保存",
   "apply": true,
-  "kicker": "THE MACRO ISSUE"
+  "kicker": "THE 5 INDICATORS"
  },
  {
-  "no": 50,
+  "no": 57,
   "styles": [
    "magazine"
   ],
-  "em": "8種類",
+  "em": "違い",
   "queries": [
-   "oysters",
-   "red meat",
-   "seaweed",
-   "nuts",
-   "whole grains"
+   "notebook pen",
+   "vegetables",
+   "tofu",
+   "fish",
+   "salad bowl"
   ],
-  "hook": "微量ミネラルは、\\nどの8種類?",
-  "ans": "鉄・亜鉛・銅・マンガン・ヨウ素・セレン・クロム・モリブデンです。",
-  "why": "必要量は少ないものの、食事摂取基準で基準が示されているからです。",
-  "pt": "少量でも、基準がある栄養素です。",
-  "cta": "保存して、チェックリストに",
+  "hook": "「推奨量」と\\n「目安量」の違い",
+  "ans": "推奨量は計算で、目安量は十分な根拠が得にくいときに決められた値です。",
+  "why": "推定平均必要量を算定できない栄養素には、目安量が使われるからです。",
+  "pt": "値の名前で、決め方が分かる。",
+  "cta": "保存して、見返そう",
+  "apply": true,
+  "kicker": "READING THE TABLE"
+ },
+ {
+  "no": 58,
+  "styles": [
+   "recipe"
+  ],
+  "em": "上限",
+  "queries": [
+   "measuring spoon",
+   "tablet",
+   "water glass",
+   "vegetables basket",
+   "green tea"
+  ],
+  "hook": "「耐容上限量」は、\\nどんな値?",
+  "ans": "習慣的に摂っても、健康障害のリスクがないとされる上限の値です。",
+  "why": "摂りすぎを避ける目安として、設定されている栄養素があるからです。",
+  "pt": "多ければよい、ではない。",
+  "cta": "保存して、見返そう",
+  "apply": true
+ },
+ {
+  "no": 59,
+  "styles": [
+   "recipe"
+  ],
+  "em": "マンガン",
+  "queries": [
+   "tea leaves",
+   "brown rice",
+   "soybeans",
+   "nuts",
+   "pineapple"
+  ],
+  "hook": "マンガンにも、\\n基準がある?",
+  "ans": "目安量と耐容上限量が設定されています。",
+  "why": "必要な量にも、摂りすぎの目安にも、決まりがあるからです。",
+  "pt": "ミネラルは、まだまだある。",
+  "cta": "保存して、見返そう",
+  "apply": true
+ },
+ {
+  "no": 60,
+  "styles": [
+   "magazine"
+  ],
+  "em": "モリブデン",
+  "queries": [
+   "beans",
+   "lentils",
+   "peas",
+   "grain",
+   "bread"
+  ],
+  "hook": "モリブデンにも、\\n基準がある?",
+  "ans": "推奨量などが設定されています。",
+  "why": "微量ミネラルにも、食事摂取基準で数値が示されているからです。",
+  "pt": "名前を知るところから。",
+  "cta": "あとで見返せるように保存",
   "apply": true,
   "kicker": "THE TRACE ISSUE"
  },
  {
-  "no": 51,
-  "styles": [
-   "recipe"
-  ],
-  "em": "基準",
-  "queries": [
-   "cocoa beans",
-   "nuts",
-   "shellfish",
-   "mushrooms",
-   "beans"
-  ],
-  "hook": "銅にも、\\n基準があるって知ってた?",
-  "ans": "推定平均必要量と推奨量が、設定されています。",
-  "why": "銅も、食事摂取基準で扱われる必須ミネラルだからです。",
-  "pt": "聞き慣れなくても、基準のあるミネラル。",
-  "cta": "保存して、見返そう",
-  "apply": true
- },
- {
-  "no": 52,
-  "styles": [
-   "recipe"
-  ],
-  "em": "耐容上限量",
-  "queries": [
-   "kelp seaweed",
-   "wakame",
-   "japanese soup",
-   "fish dish",
-   "rice bowl"
-  ],
-  "hook": "ヨウ素は、\\n海藻に含まれる?",
-  "ans": "わかめや昆布などの海藻に、含まれるミネラルです。",
-  "why": "ヨウ素には、推奨量と耐容上限量の両方が設定されています。",
-  "pt": "食べすぎ・不足の両方に目を向ける。",
-  "cta": "保存して、見返そう",
-  "apply": true
- },
- {
-  "no": 53,
+  "no": 61,
   "styles": [
    "magazine"
   ],
-  "em": "推奨量",
+  "em": "食塩相当量",
   "queries": [
-   "fish",
-   "eggs",
-   "grains",
-   "mushrooms",
-   "garlic"
+   "salt shaker",
+   "miso soup",
+   "soy sauce",
+   "pickles",
+   "salt crystals"
   ],
-  "hook": "セレンにも、\\n推奨量がある?",
-  "ans": "推定平均必要量・推奨量・耐容上限量が、設定されています。",
-  "why": "セレンも、食事摂取基準で扱われる微量ミネラルだからです。",
-  "pt": "不足にも過剰にも、目安がある。",
+  "hook": "ナトリウムは、\\n食塩相当量で見る?",
+  "ans": "食事摂取基準では、食塩相当量(g)でも示されています。",
+  "why": "食品表示のナトリウム量は、食塩相当量に換算できるからです。",
+  "pt": "表示を見て、確かめてみる。",
+  "cta": "保存して、見返そう",
+  "apply": true,
+  "kicker": "READ THE LABEL"
+ },
+ {
+  "no": 62,
+  "styles": [
+   "recipe"
+  ],
+  "em": "健康な人",
+  "queries": [
+   "family dinner table",
+   "breakfast",
+   "salad",
+   "fruit bowl",
+   "rice and miso soup"
+  ],
+  "hook": "食事摂取基準は、\\n誰のための基準?",
+  "ans": "健康な人を対象に、栄養素の摂取量の目安を示したものです。",
+  "why": "病気の治療のための基準ではなく、日常の食事を考えるための基準だからです。",
+  "pt": "毎日の食事を考える物差し。",
+  "cta": "保存して、見返そう",
+  "apply": true
+ },
+ {
+  "no": 63,
+  "styles": [
+   "magazine"
+  ],
+  "em": "年齢",
+  "queries": [
+   "children lunch",
+   "elderly dinner",
+   "family meal",
+   "school lunch",
+   "fruit"
+  ],
+  "hook": "基準は、\\n年齢で変わる?",
+  "ans": "性別と年齢の区分ごとに、数値が示されています。",
+  "why": "体の大きさや成長の段階が、年齢や性別で異なるからです。",
+  "pt": "自分の区分を、見てみる。",
   "cta": "あとで見返せるように保存",
   "apply": true,
-  "kicker": "THE SELENIUM ISSUE"
+  "kicker": "FOR EVERY AGE"
  },
  {
-  "no": 54,
+  "no": 64,
   "styles": [
    "magazine"
   ],
-  "em": "上限",
+  "em": "付加量",
   "queries": [
-   "dairy products",
-   "legumes",
-   "fish",
-   "whole grains",
-   "nuts"
+   "pregnant woman belly hands",
+   "soup",
+   "spinach",
+   "fruit plate",
+   "tea cup"
   ],
-  "hook": "リンにも、\\n上限がある?",
-  "ans": "目安量と耐容上限量が、設定されています。",
-  "why": "リンも、食事摂取基準で扱われる多量ミネラルだからです。",
-  "pt": "ミネラルは、多ければよいわけではない。",
+  "hook": "妊娠中・授乳中の\\n基準もある?",
+  "ans": "あります。付加量という考え方で示されています。",
+  "why": "妊婦・授乳婦の状況に合わせた値が、別に設けられているからです。",
+  "pt": "基準は、状況別にも示される。",
   "cta": "保存して、見返そう",
   "apply": true,
-  "kicker": "THE PHOSPHORUS ISSUE"
+  "kicker": "SPECIAL EDITION"
+ },
+ {
+  "no": 65,
+  "styles": [
+   "recipe"
+  ],
+  "em": "2025年版",
+  "queries": [
+   "calendar",
+   "notebook",
+   "document stack",
+   "pen",
+   "desk plant"
+  ],
+  "hook": "2025年版は、\\nいつまで使う?",
+  "ans": "2025年度から2029年度までの、5年間です。",
+  "why": "食事摂取基準は、5年ごとに見直されるからです。",
+  "pt": "最新版を確かめておく。",
+  "cta": "保存して、見返そう",
+  "apply": true
+ },
+ {
+  "no": 66,
+  "styles": [
+   "recipe"
+  ],
+  "em": "1000分の1",
+  "queries": [
+   "measuring spoon",
+   "kitchen scale",
+   "sea salt",
+   "spoon powder",
+   "glass jar"
+  ],
+  "hook": "mgとμgは、\\nどれだけ違う?",
+  "ans": "1mgは1000μg。μgは、mgの1000分の1です。",
+  "why": "微量ミネラルは、μg(マイクログラム)で示されることが多いからです。",
+  "pt": "単位を見て、桁をつかむ。",
+  "cta": "保存して、見返そう",
+  "apply": true
+ },
+ {
+  "no": 67,
+  "styles": [
+   "magazine"
+  ],
+  "em": "習慣的",
+  "queries": [
+   "calendar week",
+   "meal prep",
+   "lunch box",
+   "dinner table",
+   "breakfast plate"
+  ],
+  "hook": "1日だけで、\\n判断していい?",
+  "ans": "基準は、習慣的な摂取量で考えるものです。",
+  "why": "日によって食事が違っても、続けた平均で見るからです。",
+  "pt": "1日より、続けて見る。",
+  "cta": "あとで見返せるように保存",
+  "apply": true,
+  "kicker": "THE LONG VIEW"
  }
 ]
